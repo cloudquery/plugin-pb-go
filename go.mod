@@ -5,7 +5,7 @@ go 1.27.2
 require (
 	github.com/Masterminds/semver v1.5.0
 	github.com/apache/arrow-go/v18 v18.9.0
-	github.com/avast/retry-go/v5 v5.0.0
+	github.com/avast/retry-go/v5 v5.1.1
 	github.com/cloudquery/cloudquery-api-go v1.14.13
 	github.com/distribution/reference v0.6.0
 	github.com/ghodss/yaml v1.0.0
