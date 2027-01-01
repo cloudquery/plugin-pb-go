@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.29.3](https://github.com/cloudquery/plugin-pb-go/compare/v1.29.2...v1.29.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update go module directive to v1.27.4 ([#733](https://github.com/cloudquery/plugin-pb-go/issues/733)) ([f3236ed](https://github.com/cloudquery/plugin-pb-go/commit/f3236ed0e1f64bf21b36c4a59628f54d3259fe3b))
+* **deps:** Update golang.org/x/exp digest to b60be12 ([#741](https://github.com/cloudquery/plugin-pb-go/issues/741)) ([a719c7f](https://github.com/cloudquery/plugin-pb-go/commit/a719c7f19ead0345741cb4983eb177c7b8542272))
+* **deps:** Update module github.com/avast/retry-go/v5 to v5.1.1 ([#735](https://github.com/cloudquery/plugin-pb-go/issues/735)) ([d6262e5](https://github.com/cloudquery/plugin-pb-go/commit/d6262e5acf46eebfef695979319c7c6cc3b39a96))
+* **deps:** Update module github.com/cloudquery/cloudquery-api-go to v1.14.14 ([#738](https://github.com/cloudquery/plugin-pb-go/issues/738)) ([9e0fa1f](https://github.com/cloudquery/plugin-pb-go/commit/9e0fa1fd6680fad2083affbcf999c30c596c7671))
+* **deps:** Update module github.com/moby/moby/api to v1.57.1 ([#743](https://github.com/cloudquery/plugin-pb-go/issues/743)) ([a3fc86d](https://github.com/cloudquery/plugin-pb-go/commit/a3fc86d9e86d41c95ef62ab43d4ad0ea9cd9079a))
+* **deps:** Update module github.com/moby/moby/client to v0.6.3 ([#734](https://github.com/cloudquery/plugin-pb-go/issues/734)) ([190feaf](https://github.com/cloudquery/plugin-pb-go/commit/190feaff745037bd7b4ae4796390dac2ac33774f))
+* **deps:** Update module github.com/moby/moby/client to v0.6.4 ([#744](https://github.com/cloudquery/plugin-pb-go/issues/744)) ([87dea56](https://github.com/cloudquery/plugin-pb-go/commit/87dea5635aa456186e84e52f1a72827daf0acb26))
+* **deps:** Update module google.golang.org/grpc to v1.86.0 ([#739](https://github.com/cloudquery/plugin-pb-go/issues/739)) ([972f69d](https://github.com/cloudquery/plugin-pb-go/commit/972f69d6eb015d5255a4e38ffd2adb9a0cf8b727))
+
 ## [1.29.2](https://github.com/cloudquery/plugin-pb-go/compare/v1.29.1...v1.29.2) (2026-11-23)
 
 
